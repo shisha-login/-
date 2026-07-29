@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta name="description" content="Юрист Денис — круглосуточная юридическая помощь 24/7. Консультации, семейные споры, недвижимость, защита прав потребителей. Опыт 10 лет. Бесплатная консультация онлайн.">
+  <meta name="keywords" content="юрист Денис, юрист 24/7, консультация юриста, семейный юрист, юрист по недвижимости, защита прав, суд, онлайн юрист, бесплатная консультация">
+  <meta property="og:title" content="Юрист Денис | Круглосуточная помощь 24/7">
+  <meta property="og:description" content="Профессиональная юридическая консультация. Решим ваш вопрос в любое время.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1200&auto=format&fit=crop">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230A1628'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Georgia,serif' fill='%23D4AF37' text-anchor='middle'%3E%D0%94%3C/text%3E%3C/svg%3E">
+  <title>Юрист Денис | 24/7 Юридическая помощь</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1" defer></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --deep-blue: #0A1628;
+      --gold: #D4AF37;
+      --gold-hover: #E6C34A;
+      --gold-glow: rgba(212, 175, 55, 0.5);
+      --text-muted: #A0AEC0;
+      --text-light: #E2E8F0;
+      --border-gold: rgba(212, 175, 55, 0.2);
+      --border-gold-hover: rgba(212, 175, 55, 0.45);
+      --whatsapp: #25D366;
+      --telegram: #0088cc;
+      --max-color: #6B3DE8;
+      --card-bg: rgba(255, 255, 255, 0.03);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+    }
+
+    body {
+      background-color: var(--deep-blue);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #FFFFFF;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .logo, .hero-title, .section-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 700;
+    }
+
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .gold-text { color: var(--gold); }
+
+    /* Кнопки */
+    .gold-btn {
+      background: linear-gradient(135deg, var(--gold) 0%, #B4942E 100%);
+      color: var(--deep-blue);
+      font-weight: 700;
+      padding: 14px 32px;
+      border: none;
+      border-radius: 50px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.35s cubic-bezier(0.23, 1, 0.32, 1);
+      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.25);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gold-btn::after {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      width: 0; height: 0;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.3);
+      transform: translate(-50%, -50%);
+      transition: width 0.6s, height 0.6s;
+    }
+
+    .gold-btn:hover::after { width: 300px; height: 300px; }
+    .gold-btn:hover {
+      box-shadow: 0 12px 32px var(--gold-glow);
+      transform: translateY(-2px);
+      background: linear-gradient(135deg, var(--gold-hover) 0%, #C9A73A 100%);
+    }
+    .gold-btn:active { transform: translateY(0); }
+    .gold-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+    .gold-btn:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+
+    .gold-btn-outline {
+      background: transparent;
+      color: var(--gold);
+      border: 2px solid var(--gold);
+      box-shadow: none;
+    }
+    .gold-btn-outline:hover { background: rgba(212, 175, 55, 0.1); color: white; }
+
+    /* Кнопки мессенджеров */
+    .whatsapp-btn { background: var(--whatsapp); color: white; box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3); }
+    .whatsapp-btn:hover { background: #1da851; box-shadow: 0 12px 28px rgba(37, 211, 102, 0.45); }
+
+    .telegram-btn { background: var(--telegram); color: white; box-shadow: 0 8px 20px rgba(0, 136, 204, 0.3); }
+    .telegram-btn:hover { background: #0077b5; box-shadow: 0 12px 28px rgba(0, 136, 204, 0.45); }
+
+    .max-btn { background: var(--max-color); color: white; box-shadow: 0 8px 20px rgba(107, 61, 232, 0.3); }
+    .max-btn:hover { background: #5a2fd0; box-shadow: 0 12px 28px rgba(107, 61, 232, 0.45); }
+
+    /* Glassmorphism */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-gold);
+      border-radius: 28px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+      transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .glass-card:hover {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: var(--border-gold-hover);
+      transform: translateY(-8px);
+      box-shadow: 0 30px 50px rgba(0, 0, 0, 0.7), 0 0 30px rgba(212, 175, 55, 0.12);
+    }
+
+    /* Header */
+    header {
+      padding: 16px 0;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 100;
+      background: rgba(10, 22, 40, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; }
+    .logo {
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 1px;
+      text-shadow: 0 0 18px rgba(212, 175, 55, 0.4);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .logo i { font-size: 1.4rem; }
+    .logo span { color: #FFFFFF; font-weight: 400; font-size: 1rem; display: block; letter-spacing: 0; text-shadow: none; }
+    .logo-text { display: flex; flex-direction: column; line-height: 1.2; }
+    .nav-links { display: flex; gap: 28px; align-items: center; }
+    .nav-links a {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.6rem;
+      cursor: pointer;
+      padding: 8px;
+      border-radius: 8px;
+      line-height: 1;
+    }
+    .menu-toggle:hover { background: rgba(255,255,255,0.1); }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(90deg, rgba(10,22,40,0.94) 0%, rgba(10,22,40,0.65) 100%), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1600&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      padding: 140px 0 80px;
+    }
+    .hero-content { max-width: 700px; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(212, 175, 55, 0.15);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      padding: 8px 20px;
+      border-radius: 50px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+      color: var(--gold);
+    }
+    .hero-badge .status-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #48BB78;
+      animation: pulse 2s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+    .hero-title { font-size: 3.8rem; line-height: 1.15; margin-bottom: 24px; color: white; }
+    .hero-title .gold-text { display: inline-block; }
+    .hero-sub { font-size: 1.15rem; color: #CBD5E1; margin-bottom: 32px; font-weight: 400; line-height: 1.7; }
+    .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+
+    /* Секции */
+    section { padding: 90px 0; }
+    .section-title { font-size: 2.6rem; margin-bottom: 16px; text-align: center; color: white; }
+    .section-subtitle { text-align: center; color: var(--text-muted); max-width: 600px; margin: 0 auto 55px; font-size: 1.05rem; }
+
+    /* Услуги */
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+    .service-card { padding: 36px 28px; text-align: center; }
+    .service-icon {
+      font-size: 3.2rem;
+      color: var(--gold);
+      margin-bottom: 18px;
+      transition: transform 0.3s ease, filter 0.3s ease;
+      display: inline-block;
+    }
+    .service-card:hover .service-icon {
+      transform: rotate(5deg) scale(1.1);
+      filter: drop-shadow(0 0 14px var(--gold-glow));
+    }
+    .service-card h3 { font-size: 1.5rem; margin-bottom: 10px; color: white; }
+    .service-card p { color: #CBD5E1; margin-bottom: 22px; }
+    .text-link {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: gap 0.3s;
+    }
+    .text-link:hover { gap: 10px; }
+
+    /* О Денисе */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+    .about-image {
+      width: 100%;
+      aspect-ratio: 1;
+      border-radius: 28px;
+      object-fit: cover;
+      border: 2px solid var(--border-gold);
+    }
+    .about-text h3 { font-size: 1.8rem; margin-bottom: 16px; color: var(--gold); }
+    .about-stats { display: flex; justify-content: space-between; gap: 30px; margin-top: 30px; flex-wrap: wrap; }
+    .stat-item { text-align: center; }
+    .stat-number {
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: var(--gold);
+      font-family: 'Playfair Display', serif;
+      text-shadow: 0 0 25px rgba(212,175,55,0.5);
+      line-height: 1.1;
+    }
+    .stat-label { color: var(--text-muted); font-size: 0.95rem; }
+
+    /* Преимущества */
+    .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 24px; }
+    .benefit-item { padding: 30px 22px; text-align: center; }
+    .benefit-item i { font-size: 2.5rem; color: var(--gold); margin-bottom: 14px; display: block; }
+
+    /* Этапы */
+    .steps-chain { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 20px; }
+    .step { flex: 1; min-width: 180px; text-align: center; }
+    .step-circle {
+      width: 75px; height: 75px;
+      background: rgba(212,175,55,0.1);
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 18px;
+      font-size: 2rem;
+      color: var(--gold);
+      transition: all 0.3s;
+    }
+    .step:hover .step-circle {
+      background: rgba(212,175,55,0.2);
+      box-shadow: 0 0 25px var(--gold-glow);
+    }
+
+    /* FAQ */
+    .faq-wrapper { max-width: 800px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 4px; }
+    .faq-question {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: white;
+      padding: 22px 0;
+      font-size: 1.15rem;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      text-align: left;
+      transition: color 0.3s;
+      font-family: 'Inter', sans-serif;
+      gap: 15px;
+    }
+    .faq-question:hover { color: var(--gold); }
+    .faq-question:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+    .faq-question i { transition: transform 0.4s cubic-bezier(0.33, 1, 0.68, 1); flex-shrink: 0; }
+    .faq-item.active .faq-question i { transform: rotate(180deg); }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s cubic-bezier(0.33, 1, 0.68, 1), padding 0.3s;
+      color: #CBD5E1;
+      padding-right: 10px;
+    }
+    .faq-item.active .faq-answer { padding-bottom: 20px; }
+
+    /* Отзывы */
+    .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+    .review-card { padding: 30px; }
+    .stars { color: var(--gold); margin-bottom: 12px; font-size: 1.1rem; display: flex; gap: 3px; }
+    .review-card p { color: #CBD5E1; margin-bottom: 15px; font-style: italic; }
+
+    /* Форма */
+    .contact-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+    .form-card { padding: 36px; }
+    .contact-info-card { padding: 30px; }
+    .contact-info-card h3 { margin-bottom: 20px; color: var(--gold); display: flex; align-items: center; gap: 8px; }
+    .messenger-buttons { display: flex; flex-direction: column; gap: 12px; margin-top: 18px; }
+    .messenger-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 20px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      transition: all 0.3s;
+      font-size: 0.95rem;
+    }
+    .messenger-btn:hover { transform: translateX(5px); }
+    .messenger-btn i { font-size: 1.5rem; }
+
+    input, textarea {
+      width: 100%;
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(212,175,55,0.25);
+      border-radius: 14px;
+      color: white;
+      font-family: 'Inter', sans-serif;
+      outline: none;
+      transition: border-color 0.3s, box-shadow 0.3s;
+      font-size: 0.95rem;
+    }
+    input:focus, textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 15px rgba(212,175,55,0.2);
+    }
+    input::placeholder, textarea::placeholder { color: #64748B; }
+    .checkbox-wrapper { display: flex; align-items: flex-start; gap: 10px; margin: 6px 0; }
+    .checkbox-wrapper input[type="checkbox"] {
+      width: 20px; height: 20px;
+      margin-top: 2px;
+      accent-color: var(--gold);
+      flex-shrink: 0;
+    }
+    .checkbox-wrapper label { font-size: 0.9rem; color: #CBD5E1; line-height: 1.5; }
+    .checkbox-wrapper a { color: var(--gold); text-decoration: underline; background: none; border: none; cursor: pointer; font: inherit; padding: 0; }
+
+    /* Honeypot - скрыто от людей, видно ботам */
+    .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+    /* Плавающие кнопки */
+    .floating-buttons {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 99;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .floating-btn {
+      width: 55px; height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      color: white;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      transition: all 0.3s;
+      position: relative;
+    }
+    .floating-btn:hover { transform: scale(1.1); }
+    .floating-btn::after {
+      content: attr(data-tooltip);
+      position: absolute;
+      right: 65px;
+      background: rgba(0,0,0,0.85);
+      color: white;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s;
+    }
+    .floating-btn:hover::after { opacity: 1; }
+
+    /* Индикатор отправки */
+    .form-status {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      margin-top: 15px;
+      font-weight: 600;
+    }
+    .form-status.success { display: flex; background: rgba(72, 187, 120, 0.2); color: #48BB78; border: 1px solid #48BB78; }
+    .form-status.error { display: flex; background: rgba(245, 101, 101, 0.2); color: #F56565; border: 1px solid #F56565; }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 35px 0;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--gold); text-decoration: none; background: none; border: none; cursor: pointer; font: inherit; }
+    footer a:hover { text-decoration: underline; }
+
+    /* Кнопка Наверх */
+    .scroll-top {
+      position: fixed;
+      bottom: 28px;
+      left: 28px;
+      z-index: 99;
+      width: 45px; height: 45px;
+      border-radius: 50%;
+      background: rgba(212,175,55,0.2);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: 1.3rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s;
+    }
+    .scroll-top.visible { opacity: 1; pointer-events: all; }
+    .scroll-top:hover { background: var(--gold); color: var(--deep-blue); }
+
+    /* Модальное окно политики конфиденциальности */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(4px);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .modal-overlay.active { display: flex; }
+    .modal-box {
+      background: var(--deep-blue);
+      border: 1px solid var(--border-gold-hover);
+      border-radius: 24px;
+      max-width: 640px;
+      width: 100%;
+      max-height: 80vh;
+      overflow-y: auto;
+      padding: 36px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+    }
+    .modal-box h3 { color: var(--gold); margin-bottom: 18px; font-size: 1.5rem; }
+    .modal-box p { color: #CBD5E1; margin-bottom: 14px; font-size: 0.95rem; line-height: 1.7; }
+    .modal-close {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 10px 22px;
+      border-radius: 50px;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    .modal-close:hover { background: rgba(212,175,55,0.1); }
+
+    /* Адаптив */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background: rgba(10, 22, 40, 0.98);
+        position: absolute;
+        top: 70px; left: 0;
+        width: 100%;
+        padding: 25px;
+        gap: 18px;
+        border-bottom: 1px solid var(--border-gold);
+      }
+      .nav-links.active { display: flex; }
+      .menu-toggle { display: block; }
+      .hero-title { font-size: 2.6rem; }
+      .hero-buttons { flex-direction: column; }
+      .hero-buttons .gold-btn { width: 100%; justify-content: center; }
+      .contact-wrapper { grid-template-columns: 1fr; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-stats { justify-content: center; }
+      .about-image { max-width: 300px; margin: 0 auto; }
+      .section-title { font-size: 2.2rem; }
+      .steps-chain { flex-direction: column; align-items: center; }
+      .floating-buttons { bottom: 20px; right: 20px; gap: 10px; }
+      .floating-btn { width: 48px; height: 48px; font-size: 1.4rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Хедер -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <i class="ph ph-scales"></i>
+        <span class="logo-text">Денис<span>Юридическая помощь 24/7</span></span>
+      </a>
+      <nav class="nav-links" id="navMenu" role="navigation" aria-label="Главное меню">
+        <a href="#services">Услуги</a>
+        <a href="#about">Обо мне</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contact">Контакты</a>
+        <a href="#contact" class="gold-btn" style="padding: 10px 22px; font-size: 0.9rem;">Консультация 24/7</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">
+        <i class="ph ph-list" id="menuIcon"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-content" data-aos="fade-up">
+        <div class="hero-badge">
+          <span class="status-dot" aria-hidden="true"></span> На связи 24/7
+        </div>
+        <h1 class="hero-title">Юрист <span class="gold-text">Денис</span> — ваш надёжный защитник</h1>
+        <p class="hero-sub">10 лет опыта. Бесплатная онлайн-консультация. Решаю вопросы любой сложности в любое время суток.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="gold-btn">
+            <i class="ph ph-phone-call"></i> Бесплатная консультация
+          </a>
+          <a href="#" class="gold-btn whatsapp-btn" data-contact="whatsapp" target="_blank" rel="noopener">
+            <i class="ph ph-whatsapp-logo"></i> WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Мои услуги</h2>
+        <p class="section-subtitle" data-aos="fade-up">Комплексная юридическая поддержка для физических и юридических лиц</p>
+        <div class="services-grid">
+          <div class="glass-card service-card" data-aos="zoom-in">
+            <i class="ph ph-scales service-icon"></i>
+            <h3>Консультация</h3>
+            <p>Устная и письменная консультация по любым правовым вопросам</p>
+            <a href="#contact" class="text-link">Записаться <i class="ph ph-arrow-right"></i></a>
+          </div>
+          <div class="glass-card service-card" data-aos="zoom-in" data-aos-delay="100">
+            <i class="ph ph-users-three service-icon"></i>
+            <h3>Семейные споры</h3>
+            <p>Развод, раздел имущества, алименты, определение места жительства детей</p>
+            <a href="#contact" class="text-link">Подробнее <i class="ph ph-arrow-right"></i></a>
+          </div>
+          <div class="glass-card service-card" data-aos="zoom-in" data-aos-delay="200">
+            <i class="ph ph-house service-icon"></i>
+            <h3>Недвижимость</h3>
+            <p>Сопровождение сделок, споры с застройщиками, земельные вопросы</p>
+            <a href="#contact" class="text-link">Подробнее <i class="ph ph-arrow-right"></i></a>
+          </div>
+          <div class="glass-card service-card" data-aos="zoom-in" data-aos-delay="100">
+            <i class="ph ph-shield-check service-icon"></i>
+            <h3>Защита прав потребителей</h3>
+            <p>Возврат товаров, некачественные услуги, споры с продавцами</p>
+            <a href="#contact" class="text-link">Подробнее <i class="ph ph-arrow-right"></i></a>
+          </div>
+          <div class="glass-card service-card" data-aos="zoom-in" data-aos-delay="200">
+            <i class="ph ph-briefcase service-icon"></i>
+            <h3>Арбитраж</h3>
+            <p>Взыскание долгов, банкротство, корпоративные споры</p>
+            <a href="#contact" class="text-link">Подробнее <i class="ph ph-arrow-right"></i></a>
+          </div>
+          <div class="glass-card service-card" data-aos="zoom-in" data-aos-delay="300">
+            <i class="ph ph-globe service-icon"></i>
+            <h3>Онлайн-юрист</h3>
+            <p>Консультации по видео, аудио, в мессенджерах. Работаю по всей России</p>
+            <a href="#contact" class="text-link">Подробнее <i class="ph ph-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div data-aos="fade-right">
+            <!-- ЗАМЕНИТЕ на реальное фото Дениса — стоковое фото подрывает доверие, если клиент узнает -->
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=800&auto=format&fit=crop" alt="Юрист Денис" class="about-image" loading="lazy">
+          </div>
+          <div data-aos="fade-left">
+            <h3>Денис — ваш личный юрист</h3>
+            <p style="color: #CBD5E1; margin-bottom: 15px; line-height: 1.7;">
+              Более 10 лет помогаю людям решать сложные правовые вопросы. Специализируюсь на семейном праве, недвижимости и защите прав потребителей.
+            </p>
+            <p style="color: #CBD5E1; line-height: 1.7;">
+              Работаю 24/7 — вы можете обратиться в любое время. Первая консультация всегда бесплатна.
+            </p>
+            <div class="about-stats">
+              <div class="stat-item">
+                <div class="stat-number counter" data-target="500">0</div>
+                <div class="stat-label">выигранных дел</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number counter" data-target="1200">0</div>
+                <div class="stat-label">довольных клиентов</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">лет опыта</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section id="benefits">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Почему выбирают меня</h2>
+        <div class="benefits-grid">
+          <div class="glass-card benefit-item" data-aos="flip-left">
+            <i class="ph ph-clock"></i>
+            <h4>Доступность 24/7</h4>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">На связи в любое время суток</p>
+          </div>
+          <div class="glass-card benefit-item" data-aos="flip-left" data-aos-delay="100">
+            <i class="ph ph-currency-circle-dollar"></i>
+            <h4>Честные цены</h4>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Фиксированная стоимость в договоре</p>
+          </div>
+          <div class="glass-card benefit-item" data-aos="flip-left" data-aos-delay="200">
+            <i class="ph ph-trophy"></i>
+            <h4>Результат</h4>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Ориентирован на победу</p>
+          </div>
+          <div class="glass-card benefit-item" data-aos="flip-left">
+            <i class="ph ph-lock-key"></i>
+            <h4>Конфиденциальность</h4>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Полная защита ваших данных</p>
+          </div>
+          <div class="glass-card benefit-item" data-aos="flip-left" data-aos-delay="100">
+            <i class="ph ph-target"></i>
+            <h4>Индивидуальный подход</h4>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Стратегия под вашу ситуацию</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Этапы -->
+    <section>
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Как я работаю</h2>
+        <div class="steps-chain">
+          <div class="step" data-aos="fade-right">
+            <div class="step-circle"><i class="ph ph-chat-circle-text"></i></div>
+            <h4>Оставляете заявку</h4>
+            <p style="color: var(--text-muted); font-size: 0.85rem;">Через форму или мессенджер</p>
+          </div>
+          <div class="step" data-aos="fade-up" data-aos-delay="100">
+            <div class="step-circle"><i class="ph ph-phone-call"></i></div>
+            <h4>Бесплатная консультация</h4>
+            <p style="color: var(--text-muted); font-size: 0.85rem;">Обсуждаем ситуацию</p>
+          </div>
+          <div class="step" data-aos="fade-up" data-aos-delay="200">
+            <div class="step-circle"><i class="ph ph-strategy"></i></div>
+            <h4>Разрабатываю стратегию</h4>
+            <p style="color: var(--text-muted); font-size: 0.85rem;">План действий</p>
+          </div>
+          <div class="step" data-aos="fade-left" data-aos-delay="300">
+            <div class="step-circle"><i class="ph ph-check-fat"></i></div>
+            <h4>Решаю вопрос</h4>
+            <p style="color: var(--text-muted); font-size: 0.85rem;">До полного результата</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+      <div class="container faq-wrapper">
+        <h2 class="section-title" data-aos="fade-up">Часто задаваемые вопросы</h2>
+        <div class="faq-item" data-aos="fade-up">
+          <button class="faq-question" aria-expanded="false">
+            Сколько стоит консультация?
+            <i class="ph ph-caret-down"></i>
+          </button>
+          <div class="faq-answer"><p>Первичная консультация абсолютно бесплатна. Далее стоимость фиксируется в договоре и зависит от сложности дела. Никаких скрытых платежей.</p></div>
+        </div>
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+          <button class="faq-question" aria-expanded="false">
+            Вы работаете в выходные и ночью?
+            <i class="ph ph-caret-down"></i>
+          </button>
+          <div class="faq-answer"><p>Да, я доступен 24/7. Вы можете написать в мессенджеры в любое время, и я отвечу при первой возможности. Для срочных вопросов доступен телефон.</p></div>
+        </div>
+        <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+          <button class="faq-question" aria-expanded="false">
+            Можно ли решить вопрос полностью онлайн?
+            <i class="ph ph-caret-down"></i>
+          </button>
+          <div class="faq-answer"><p>Да, большинство вопросов решаю удалённо через видеозвонки, мессенджеры и электронную почту. Личная встреча возможна по договорённости.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Отзывы клиентов</h2>
+        <div class="reviews-grid">
+          <div class="glass-card review-card" data-aos="fade-up">
+            <div class="stars" aria-label="Оценка 5 из 5">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+            </div>
+            <p>«Огромное спасибо Денису! Помог вернуть деньги за некачественный товар. Всё чётко и быстро.»</p>
+            <strong style="color: var(--gold);">Анна К.</strong>
+          </div>
+          <div class="glass-card review-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="stars" aria-label="Оценка 5 из 5">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+            </div>
+            <p>«Решил семейный спор в мою пользу. Грамотный специалист, всегда на связи.»</p>
+            <strong style="color: var(--gold);">Игорь П.</strong>
+          </div>
+          <div class="glass-card review-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="stars" aria-label="Оценка 5 из 5">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+            </div>
+            <p>«Обратилась ночью с срочным вопросом по недвижимости — Денис ответил через 15 минут. Рекомендую!»</p>
+            <strong style="color: var(--gold);">Елена В.</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты + Форма -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Свяжитесь со мной</h2>
+        <p class="section-subtitle" data-aos="fade-up">Опишите вашу проблему — я свяжусь с вами в ближайшее время</p>
+        <div class="contact-wrapper">
+          <div class="glass-card form-card" data-aos="fade-right">
+            <form id="contactForm" novalidate>
+              <input type="text" name="name" placeholder="Ваше имя" required aria-label="Ваше имя" autocomplete="name">
+              <input type="tel" name="phone" placeholder="Телефон" required aria-label="Телефон" autocomplete="tel">
+              <textarea name="problem" rows="4" placeholder="Краткое описание проблемы" aria-label="Описание проблемы"></textarea>
+              <!-- Honeypot: невидимо для людей, боты обычно заполняют все поля -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="website">Оставьте это поле пустым</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="checkbox-wrapper">
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">Я согласен с <button type="button" id="openPolicy">политикой обработки персональных данных</button></label>
+              </div>
+              <button type="submit" class="gold-btn" style="width: 100%; margin-top: 18px;">
+                <i class="ph ph-paper-plane-tilt"></i> Отправить заявку
+              </button>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+          <div data-aos="fade-left">
+            <div class="glass-card contact-info-card">
+              <h3><i class="ph ph-chats-circle gold-text"></i> Напишите в мессенджер</h3>
+              <p style="color: #CBD5E1; margin-bottom: 15px;">Выберите удобный способ связи. Я отвечаю 24/7.</p>
+              <div class="messenger-buttons">
+                <a href="#" class="messenger-btn whatsapp-btn" data-contact="whatsapp" target="_blank" rel="noopener">
+                  <i class="ph ph-whatsapp-logo"></i> Написать в WhatsApp
+                </a>
+                <a href="#" class="messenger-btn telegram-btn" data-contact="telegram" target="_blank" rel="noopener">
+                  <i class="ph ph-telegram-logo"></i> Написать в Telegram
+                </a>
+                <a href="#" class="messenger-btn max-btn" data-contact="max" target="_blank" rel="noopener">
+                  <i class="ph ph-chat-centered-text"></i> Написать в Max
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Юрист Денис. Все права защищены. Работаю 24/7.</p>
+      <button id="openPolicyFooter">Политика конфиденциальности</button>
+    </div>
+  </footer>
+
+  <!-- Плавающие кнопки -->
+  <div class="floating-buttons">
+    <a href="#" class="floating-btn whatsapp-btn" data-contact="whatsapp" target="_blank" rel="noopener" data-tooltip="WhatsApp" aria-label="Написать в WhatsApp">
+      <i class="ph ph-whatsapp-logo"></i>
+    </a>
+    <a href="#" class="floating-btn telegram-btn" data-contact="telegram" target="_blank" rel="noopener" data-tooltip="Telegram" aria-label="Написать в Telegram">
+      <i class="ph ph-telegram-logo"></i>
+    </a>
+    <a href="#" class="floating-btn max-btn" data-contact="max" target="_blank" rel="noopener" data-tooltip="Max" aria-label="Написать в Max">
+      <i class="ph ph-chat-centered-text"></i>
+    </a>
+  </div>
+
+  <!-- Кнопка Наверх -->
+  <button class="scroll-top" id="scrollTop" aria-label="Наверх">
+    <i class="ph ph-arrow-up"></i>
+  </button>
+
+  <!-- Модалка политики конфиденциальности -->
+  <div class="modal-overlay" id="policyModal" role="dialog" aria-modal="true" aria-labelledby="policyTitle">
+    <div class="modal-box">
+      <h3 id="policyTitle">Политика обработки персональных данных</h3>
+      <p>Заполняя форму на этом сайте, вы соглашаетесь на обработку указанных персональных данных (имя, телефон, описание обращения) в целях обратной связи и предоставления юридической консультации.</p>
+      <p>Данные не передаются третьим лицам, кроме случаев, предусмотренных законодательством РФ, и хранятся не дольше срока, необходимого для обработки вашего обращения.</p>
+      <p>Вы вправе в любой момент отозвать согласие на обработку данных, направив соответствующее уведомление через контакты, указанные на сайте.</p>
+      <p style="color: var(--text-muted); font-size: 0.85rem;">Это типовой текст-заготовка. Перед публикацией сайта замените его на реальную политику, соответствующую 152-ФЗ «О персональных данных».</p>
+      <button class="modal-close" id="closePolicy"><i class="ph ph-x"></i> Закрыть</button>
+    </div>
+  </div>
+
+  <!-- Скрипты -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // ==========================================================
+    // КОНФИГУРАЦИЯ КОНТАКТОВ — единственное место для правки
+    // ==========================================================
+    const CONTACTS = {
+      whatsapp: { url: 'https://wa.me/79991234567?text=' + encodeURIComponent('Здравствуйте, нужна консультация юриста') },
+      telegram: { url: 'https://t.me/Denis_Lawyer' },
+      max: { url: 'https://max.ru/YOUR_MAX_USERNAME' }
+    };
+    document.querySelectorAll('[data-contact]').forEach(el => {
+      const key = el.getAttribute('data-contact');
+      if (CONTACTS[key]) el.href = CONTACTS[key].url;
+    });
+
+    // Инициализация AOS
+    AOS.init({ duration: 800, once: true, offset: 50 });
+
+    // Мобильное меню
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    const menuIcon = document.getElementById('menuIcon');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      const isExpanded = navMenu.classList.contains('active');
+      menuToggle.setAttribute('aria-expanded', isExpanded);
+      menuIcon.className = isExpanded ? 'ph ph-x' : 'ph ph-list';
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuIcon.className = 'ph ph-list';
+      });
+    });
+
+    // FAQ аккордеон (max-height считается по реальной высоте контента)
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const answer = item.querySelector('.faq-answer');
+        const isActive = item.classList.contains('active');
+
+        document.querySelectorAll('.faq-item').forEach(el => {
+          el.classList.remove('active');
+          el.querySelector('.faq-answer').style.maxHeight = null;
+        });
+        document.querySelectorAll('.faq-question').forEach(el => el.setAttribute('aria-expanded', 'false'));
+
+        if (!isActive) {
+          item.classList.add('active');
+          btn.setAttribute('aria-expanded', 'true');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+      });
+    });
+
+    // Кнопка Наверх
+    const scrollTopBtn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      scrollTopBtn.classList.toggle('visible', window.scrollY > 600);
+    });
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Модалка политики
+    const policyModal = document.getElementById('policyModal');
+    function openPolicyModal() { policyModal.classList.add('active'); }
+    function closePolicyModal() { policyModal.classList.remove('active'); }
+    document.getElementById('openPolicy').addEventListener('click', openPolicyModal);
+    document.getElementById('openPolicyFooter').addEventListener('click', openPolicyModal);
+    document.getElementById('closePolicy').addEventListener('click', closePolicyModal);
+    policyModal.addEventListener('click', (e) => { if (e.target === policyModal) closePolicyModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePolicyModal(); });
+
+    // Анимация счётчиков
+    function animateCounters() {
+      const counters = document.querySelectorAll('.counter');
+      counters.forEach(counter => {
+        const target = +counter.getAttribute('data-target');
+        const duration = 2000;
+        const step = target / (duration / 16);
+        let current = 0;
+
+        const updateCounter = () => {
+          current += step;
+          if (current < target) {
+            counter.textContent = Math.floor(current);
+            requestAnimationFrame(updateCounter);
+          } else {
+            counter.textContent = target;
+          }
+        };
+        updateCounter();
+      });
+    }
+
+    const aboutSection = document.getElementById('about');
+    let countersAnimated = false;
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !countersAnimated) {
+          animateCounters();
+          countersAnimated = true;
+        }
+      });
+    }, { threshold: 0.3 });
+
+    if (aboutSection) observer.observe(aboutSection);
+
+    // ==========================================================
+    // Отправка формы — БЕЗ токена на клиенте.
+    // Запрос уходит на свой backend-эндпоинт /api/send-form,
+    // который уже безопасно обращается к Telegram API.
+    // См. файл api/send-form.js и README.md
+    // ==========================================================
+    const form = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      // Honeypot: если скрытое поле заполнено — это бот, тихо выходим
+      if (form.website.value.trim() !== '') {
+        form.reset();
+        return;
+      }
+
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const originalHTML = submitBtn.innerHTML;
+      submitBtn.innerHTML = '<i class="ph ph-circle-notch"></i> Отправка...';
+      submitBtn.disabled = true;
+      formStatus.className = 'form-status';
+      formStatus.style.display = 'none';
+
+      const formData = {
+        name: form.name.value.trim(),
+        phone: form.phone.value.trim(),
+        problem: form.problem.value.trim()
+      };
+
+      try {
+        const response = await fetch('/api/send-form', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(formData)
+        });
+
+        if (!response.ok) throw new Error('Ошибка отправки');
+
+        formStatus.className = 'form-status success';
+        formStatus.innerHTML = '<i class="ph ph-check-circle"></i> Заявка успешно отправлена. Я свяжусь с вами в ближайшее время.';
+        form.reset();
+      } catch (error) {
+        formStatus.className = 'form-status error';
+        formStatus.innerHTML = '<i class="ph ph-x-circle"></i> Не удалось отправить форму. Пожалуйста, напишите напрямую в мессенджер.';
+      } finally {
+        submitBtn.innerHTML = originalHTML;
+        submitBtn.disabled = false;
+        formStatus.style.display = 'flex';
+
+        setTimeout(() => {
+          formStatus.style.display = 'none';
+        }, 8000);
+      }
+    });
+  </script>
+</body>
+</html>
